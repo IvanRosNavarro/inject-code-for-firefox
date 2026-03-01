@@ -1,0 +1,228 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  margin: 0;
+  padding: 0;
+  width: 350px;
+  background: #f8f9fa;
+}
+
+.popup-header {
+  background: linear-gradient(135deg, #3498db, #2980b9);
+  color: white;
+  padding: 15px;
+  text-align: center;
+}
+
+.popup-header h1 {
+  margin: 0;
+  font-size: 18px;
+  font-weight: 600;
+}
+
+.popup-header p {
+  margin: 5px 0 0;
+  font-size: 12px;
+  opacity: 0.9;
+}
+
+.popup-content {
+  padding: 15px;
+}
+
+.current-url {
+  background: white;
+  padding: 10px;
+  border-radius: 4px;
+  margin-bottom: 15px;
+  font-size: 11px;
+  word-break: break-all;
+  color: #666;
+  border: 1px solid #e0e0e0;
+}
+
+.active-injections {
+  margin-bottom: 15px;
+}
+
+.active-injections h3 {
+  margin: 0 0 10px;
+  font-size: 13px;
+  color: #555;
+}
+
+.injection-list {
+  max-height: 200px;
+  overflow-y: auto;
+}
+
+.injection-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 8px 12px;
+  background: white;
+  border: 1px solid #e0e0e0;
+  border-radius: 4px;
+  margin-bottom: 8px;
+}
+
+.injection-item:last-child {
+  margin-bottom: 0;
+}
+
+.injection-info {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.injection-name {
+  font-size: 13px;
+  font-weight: 500;
+}
+
+.badge {
+  padding: 2px 6px;
+  border-radius: 3px;
+  font-size: 10px;
+  font-weight: 600;
+  text-transform: uppercase;
+}
+
+.badge-js {
+  background: #f1c40f;
+  color: #333;
+}
+
+.badge-css {
+  background: #3498db;
+  color: white;
+}
+
+.toggle-mini {
+  position: relative;
+  width: 36px;
+  height: 20px;
+}
+
+.toggle-mini input {
+  opacity: 0;
+  width: 0;
+  height: 0;
+}
+
+.toggle-mini-slider {
+  position: absolute;
+  cursor: pointer;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background-color: #ccc;
+  transition: 0.3s;
+  border-radius: 20px;
+}
+
+.toggle-mini-slider:before {
+  position: absolute;
+  content: "";
+  height: 14px;
+  width: 14px;
+  left: 3px;
+  bottom: 3px;
+  background-color: white;
+  transition: 0.3s;
+  border-radius: 50%;
+}
+
+.toggle-mini input:checked + .toggle-mini-slider {
+  background-color: #27ae60;
+}
+
+.toggle-mini input:checked + .toggle-mini-slider:before {
+  transform: translateX(16px);
+}
+
+.no-injections {
+  text-align: center;
+  padding: 20px;
+  color: #888;
+  font-size: 13px;
+}
+
+.popup-actions {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.btn {
+  width: 100%;
+  padding: 10px;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+  font-size: 13px;
+  font-weight: 500;
+  transition: all 0.2s;
+  text-align: center;
+  text-decoration: none;
+  display: block;
+}
+
+.btn-primary {
+  background: #3498db;
+  color: white;
+}
+
+.btn-primary:hover {
+  background: #2980b9;
+}
+
+.btn-secondary {
+  background: #ecf0f1;
+  color: #333;
+}
+
+.btn-secondary:hover {
+  background: #dfe4e5;
+}
+
+.btn-run {
+  background: #27ae60;
+  color: white;
+}
+
+.btn-run:hover {
+  background: #219a52;
+}
+
+.quick-actions {
+  display: flex;
+  gap: 8px;
+  margin-bottom: 15px;
+}
+
+.quick-actions .btn {
+  flex: 1;
+}
+
+.status-indicator {
+  display: inline-block;
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  margin-right: 6px;
+}
+
+.status-active {
+  background: #27ae60;
+}
+
+.status-inactive {
+  background: #95a5a6;
+}

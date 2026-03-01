@@ -1,0 +1,181 @@
+{
+  "extensionName": {
+    "message": "Inject Custom JS and CSS"
+  },
+  "extensionDescription": {
+    "message": "Inyecta código JavaScript y CSS personalizado en cualquier página web"
+  },
+  "popupSubtitle": {
+    "message": "Inyector de código personalizado"
+  },
+  "currentUrl": {
+    "message": "URL actual:"
+  },
+  "loading": {
+    "message": "Cargando..."
+  },
+  "injectionsForPage": {
+    "message": "Inyecciones para esta página"
+  },
+  "noInjections": {
+    "message": "No hay inyecciones para esta página"
+  },
+  "runAll": {
+    "message": "Ejecutar todas"
+  },
+  "run": {
+    "message": "Ejecutar"
+  },
+  "running": {
+    "message": "Ejecutando..."
+  },
+  "executed": {
+    "message": "Ejecutadas"
+  },
+  "error": {
+    "message": "Error"
+  },
+  "manageInjections": {
+    "message": "Gestionar inyecciones"
+  },
+  "addForUrl": {
+    "message": "+ Añadir para esta URL"
+  },
+  "optionsTitle": {
+    "message": "Inject Code - Opciones"
+  },
+  "import": {
+    "message": "Importar"
+  },
+  "export": {
+    "message": "Exportar"
+  },
+  "newInjection": {
+    "message": "+ Nueva inyección"
+  },
+  "noInjectionsTitle": {
+    "message": "No hay inyecciones"
+  },
+  "noInjectionsDesc": {
+    "message": "Crea tu primera inyección de código para empezar"
+  },
+  "createInjection": {
+    "message": "+ Crear inyección"
+  },
+  "editInjection": {
+    "message": "Editar inyección"
+  },
+  "name": {
+    "message": "Nombre *"
+  },
+  "namePlaceholder": {
+    "message": "Mi inyección"
+  },
+  "type": {
+    "message": "Tipo *"
+  },
+  "description": {
+    "message": "Descripción"
+  },
+  "descriptionPlaceholder": {
+    "message": "Descripción opcional"
+  },
+  "urlFilter": {
+    "message": "Filtro URL *"
+  },
+  "urlFilterPlaceholder": {
+    "message": "*://example.com/*|*://otro.com/*"
+  },
+  "urlFilterHelp": {
+    "message": "Patrones separados por | (pipe). Usa * como comodín. Ejemplo: *://example.com/*"
+  },
+  "autoRun": {
+    "message": "Auto ejecución"
+  },
+  "autoRunHelp": {
+    "message": "Ejecutar automáticamente al cargar la página"
+  },
+  "allFrames": {
+    "message": "Todos los frames"
+  },
+  "allFramesHelp": {
+    "message": "Inyectar en todos los iframes de la página"
+  },
+  "enabled": {
+    "message": "Habilitado"
+  },
+  "enabledHelp": {
+    "message": "Activar o desactivar esta inyección"
+  },
+  "codeSource": {
+    "message": "Código fuente"
+  },
+  "customCode": {
+    "message": "Código personalizado"
+  },
+  "externalUrl": {
+    "message": "URL externa"
+  },
+  "code": {
+    "message": "Código"
+  },
+  "codePlaceholder": {
+    "message": "// Tu código aquí..."
+  },
+  "codeUrl": {
+    "message": "URL del código"
+  },
+  "codeUrlPlaceholder": {
+    "message": "https://ejemplo.com/script.js"
+  },
+  "codeUrlHelp": {
+    "message": "URL completa al archivo JS o CSS externo"
+  },
+  "cancel": {
+    "message": "Cancelar"
+  },
+  "save": {
+    "message": "Guardar"
+  },
+  "edit": {
+    "message": "Editar"
+  },
+  "delete": {
+    "message": "Eliminar"
+  },
+  "urlFilterLabel": {
+    "message": "Filtro URL:"
+  },
+  "codeLabel": {
+    "message": "Código:"
+  },
+  "noCode": {
+    "message": "// Sin código"
+  },
+  "changesSaved": {
+    "message": "Cambios guardados"
+  },
+  "exportComplete": {
+    "message": "Exportación completada"
+  },
+  "importedCount": {
+    "message": "$COUNT$ inyecciones importadas",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "importError": {
+    "message": "Error al importar: "
+  },
+  "invalidFormat": {
+    "message": "Formato inválido"
+  },
+  "confirmDelete": {
+    "message": "¿Eliminar esta inyección?"
+  },
+  "notAvailable": {
+    "message": "No disponible"
+  }
+}

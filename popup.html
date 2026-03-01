@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Inject Code</title>
+  <link rel="stylesheet" href="css/popup.css">
+</head>
+<body>
+  <div class="popup-header">
+    <h1>Inject Code</h1>
+    <p data-i18n="popupSubtitle"></p>
+  </div>
+
+  <div class="popup-content">
+    <div class="current-url">
+      <strong data-i18n="currentUrl"></strong>
+      <div id="current-url-text" data-i18n="loading"></div>
+    </div>
+
+    <div class="active-injections">
+      <h3 data-i18n="injectionsForPage"></h3>
+      <div id="injection-list" class="injection-list">
+        <div class="no-injections" data-i18n="loading"></div>
+      </div>
+    </div>
+
+    <div class="quick-actions">
+      <button class="btn btn-run" id="run-all-btn" data-i18n="runAll"></button>
+    </div>
+
+    <div class="popup-actions">
+      <button class="btn btn-primary" id="open-options" data-i18n="manageInjections"></button>
+      <button class="btn btn-secondary" id="add-quick" data-i18n="addForUrl"></button>
+    </div>
+  </div>
+
+  <script src="js/popup.js"></script>
+</body>
+</html>

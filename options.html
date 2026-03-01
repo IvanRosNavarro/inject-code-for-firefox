@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title data-i18n="optionsTitle">Inject Code - Options</title>
+  <link rel="stylesheet" href="css/options.css">
+</head>
+<body>
+  <div class="container">
+    <header>
+      <h1>Inject Code</h1>
+      <div class="header-actions">
+        <div class="import-export-section">
+          <div class="file-input-wrapper">
+            <button class="btn btn-secondary" data-i18n="import"></button>
+            <input type="file" id="import-file" accept=".json">
+          </div>
+          <button class="btn btn-secondary" id="export-btn" data-i18n="export"></button>
+        </div>
+        <button class="btn btn-primary" id="add-injection-btn" data-i18n="newInjection"></button>
+      </div>
+    </header>
+
+    <main>
+      <div id="injections-container" class="injections-list"></div>
+
+      <div id="empty-state" class="empty-state hidden">
+        <h2 data-i18n="noInjectionsTitle"></h2>
+        <p data-i18n="noInjectionsDesc"></p>
+        <button class="btn btn-primary" id="add-first-btn" data-i18n="createInjection"></button>
+      </div>
+    </main>
+  </div>
+
+  <div id="modal-overlay" class="modal-overlay">
+    <div class="modal">
+      <h2 id="modal-title" data-i18n="newInjection"></h2>
+      <form id="injection-form">
+        <input type="hidden" id="injection-id">
+
+        <div class="form-row">
+          <div class="form-group">
+            <label for="injection-name" data-i18n="name"></label>
+            <input type="text" id="injection-name" required data-i18n-placeholder="namePlaceholder">
+          </div>
+          <div class="form-group">
+            <label for="injection-type" data-i18n="type"></label>
+            <select id="injection-type" required>
+              <option value="js">JavaScript</option>
+              <option value="css">CSS</option>
+            </select>
+          </div>
+        </div>
+
+        <div class="form-group">
+          <label for="injection-description" data-i18n="description"></label>
+          <input type="text" id="injection-description" data-i18n-placeholder="descriptionPlaceholder">
+        </div>
+
+        <div class="form-group">
+          <label for="injection-url-filter" data-i18n="urlFilter"></label>
+          <input type="text" id="injection-url-filter" required data-i18n-placeholder="urlFilterPlaceholder">
+          <small data-i18n="urlFilterHelp"></small>
+        </div>
+
+        <div class="form-row">
+          <div class="form-group">
+            <div class="checkbox-group">
+              <input type="checkbox" id="injection-autorun" checked>
+              <label for="injection-autorun" data-i18n="autoRun"></label>
+            </div>
+            <small data-i18n="autoRunHelp"></small>
+          </div>
+          <div class="form-group">
+            <div class="checkbox-group">
+              <input type="checkbox" id="injection-all-frames">
+              <label for="injection-all-frames" data-i18n="allFrames"></label>
+            </div>
+            <small data-i18n="allFramesHelp"></small>
+          </div>
+          <div class="form-group">
+            <div class="checkbox-group">
+              <input type="checkbox" id="injection-enabled" checked>
+              <label for="injection-enabled" data-i18n="enabled"></label>
+            </div>
+            <small data-i18n="enabledHelp"></small>
+          </div>
+        </div>
+
+        <div class="form-group">
+          <label data-i18n="codeSource"></label>
+          <div class="code-source-toggle">
+            <button type="button" class="active" data-source="code" data-i18n="customCode"></button>
+            <button type="button" data-source="url" data-i18n="externalUrl"></button>
+          </div>
+        </div>
+
+        <div id="code-source-code" class="form-group">
+          <label for="injection-code" data-i18n="code"></label>
+          <textarea id="injection-code" data-i18n-placeholder="codePlaceholder"></textarea>
+        </div>
+
+        <div id="code-source-url" class="form-group hidden">
+          <label for="injection-url" data-i18n="codeUrl"></label>
+          <input type="text" id="injection-url" data-i18n-placeholder="codeUrlPlaceholder">
+          <small data-i18n="codeUrlHelp"></small>
+        </div>
+
+        <div class="modal-actions">
+          <button type="button" class="btn btn-secondary" id="cancel-btn" data-i18n="cancel"></button>
+          <button type="submit" class="btn btn-success" data-i18n="save"></button>
+        </div>
+      </form>
+    </div>
+  </div>
+
+  <div id="notification" class="notification"></div>
+
+  <template id="injection-card-template">
+    <div class="injection-card" data-id="">
+      <div class="injection-header">
+        <div class="injection-title">
+          <span class="drag-handle">⋮⋮</span>
+          <h3 class="card-name"></h3>
+          <span class="card-description" style="color: #888; font-size: 12px;"></span>
+        </div>
+        <div class="injection-meta">
+          <span class="badge card-type"></span>
+          <span class="badge badge-autorun card-autorun">AUTO</span>
+          <span class="badge badge-disabled card-disabled">OFF</span>
+          <div class="injection-actions">
+            <button class="btn btn-sm btn-secondary edit-btn" data-i18n="edit"></button>
+            <button class="btn btn-sm btn-danger delete-btn" data-i18n="delete"></button>
+          </div>
+        </div>
+      </div>
+      <div class="injection-body">
+        <div class="form-group">
+          <label data-i18n="urlFilterLabel"></label>
+          <div class="card-url-filter" style="font-family: monospace; background: #f5f5f5; padding: 8px; border-radius: 4px;"></div>
+        </div>
+        <div class="form-group">
+          <label data-i18n="codeLabel"></label>
+          <pre class="card-code" style="background: #2c3e50; color: #ecf0f1; padding: 15px; border-radius: 4px; overflow-x: auto; max-height: 300px;"></pre>
+        </div>
+      </div>
+    </div>
+  </template>
+
+  <script src="js/options.js"></script>
+</body>
+</html>

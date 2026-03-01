@@ -1,0 +1,181 @@
+{
+  "extensionName": {
+    "message": "Inject Custom JS and CSS"
+  },
+  "extensionDescription": {
+    "message": "Inject custom JavaScript and CSS code into any webpage"
+  },
+  "popupSubtitle": {
+    "message": "Custom code injector"
+  },
+  "currentUrl": {
+    "message": "Current URL:"
+  },
+  "loading": {
+    "message": "Loading..."
+  },
+  "injectionsForPage": {
+    "message": "Injections for this page"
+  },
+  "noInjections": {
+    "message": "No injections for this page"
+  },
+  "runAll": {
+    "message": "Run all"
+  },
+  "run": {
+    "message": "Run"
+  },
+  "running": {
+    "message": "Running..."
+  },
+  "executed": {
+    "message": "Executed"
+  },
+  "error": {
+    "message": "Error"
+  },
+  "manageInjections": {
+    "message": "Manage injections"
+  },
+  "addForUrl": {
+    "message": "+ Add for this URL"
+  },
+  "optionsTitle": {
+    "message": "Inject Code - Options"
+  },
+  "import": {
+    "message": "Import"
+  },
+  "export": {
+    "message": "Export"
+  },
+  "newInjection": {
+    "message": "+ New injection"
+  },
+  "noInjectionsTitle": {
+    "message": "No injections"
+  },
+  "noInjectionsDesc": {
+    "message": "Create your first code injection to get started"
+  },
+  "createInjection": {
+    "message": "+ Create injection"
+  },
+  "editInjection": {
+    "message": "Edit injection"
+  },
+  "name": {
+    "message": "Name *"
+  },
+  "namePlaceholder": {
+    "message": "My injection"
+  },
+  "type": {
+    "message": "Type *"
+  },
+  "description": {
+    "message": "Description"
+  },
+  "descriptionPlaceholder": {
+    "message": "Optional description"
+  },
+  "urlFilter": {
+    "message": "URL Filter *"
+  },
+  "urlFilterPlaceholder": {
+    "message": "*://example.com/*|*://other.com/*"
+  },
+  "urlFilterHelp": {
+    "message": "Patterns separated by | (pipe). Use * as wildcard. Example: *://example.com/*"
+  },
+  "autoRun": {
+    "message": "Auto run"
+  },
+  "autoRunHelp": {
+    "message": "Run automatically when page loads"
+  },
+  "allFrames": {
+    "message": "All frames"
+  },
+  "allFramesHelp": {
+    "message": "Inject in all iframes on the page"
+  },
+  "enabled": {
+    "message": "Enabled"
+  },
+  "enabledHelp": {
+    "message": "Enable or disable this injection"
+  },
+  "codeSource": {
+    "message": "Code source"
+  },
+  "customCode": {
+    "message": "Custom code"
+  },
+  "externalUrl": {
+    "message": "External URL"
+  },
+  "code": {
+    "message": "Code"
+  },
+  "codePlaceholder": {
+    "message": "// Your code here..."
+  },
+  "codeUrl": {
+    "message": "Code URL"
+  },
+  "codeUrlPlaceholder": {
+    "message": "https://example.com/script.js"
+  },
+  "codeUrlHelp": {
+    "message": "Full URL to external JS or CSS file"
+  },
+  "cancel": {
+    "message": "Cancel"
+  },
+  "save": {
+    "message": "Save"
+  },
+  "edit": {
+    "message": "Edit"
+  },
+  "delete": {
+    "message": "Delete"
+  },
+  "urlFilterLabel": {
+    "message": "URL Filter:"
+  },
+  "codeLabel": {
+    "message": "Code:"
+  },
+  "noCode": {
+    "message": "// No code"
+  },
+  "changesSaved": {
+    "message": "Changes saved"
+  },
+  "exportComplete": {
+    "message": "Export complete"
+  },
+  "importedCount": {
+    "message": "$COUNT$ injections imported",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "importError": {
+    "message": "Import error: "
+  },
+  "invalidFormat": {
+    "message": "Invalid format"
+  },
+  "confirmDelete": {
+    "message": "Delete this injection?"
+  },
+  "notAvailable": {
+    "message": "Not available"
+  }
+}
